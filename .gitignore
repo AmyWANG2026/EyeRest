@@ -1,0 +1,6 @@
+bin/
+便携版/
+*.zip
+*.pdb
+*.user
+.vs/
